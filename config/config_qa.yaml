@@ -1,0 +1,18 @@
+subinfo_fields: [{name: subject_id, type: int, constraints: {min: 101, max: 999, digits: 3}}]
+subinfo_mapping: {subject_id: Participant ID, Participant Information: Participant Information, registration_failed: Registration failed, registration_successful: Registration successful, invalid_input: "Invalid {field}"}
+window: {size: [1280, 800], units: deg, screen: 0, bg_color: black, fullscreen: false, monitor_width_cm: 35.5, monitor_distance_cm: 50}
+task: {task_name: Fitts Law Pointing Task, save_path: ./outputs/qa, language: English, voice_enabled: false, total_blocks: 1, total_trials: 32, trial_per_block: 32, conditions: [a6_w0.75, a6_w1.5, a6_w2.25, a6_w3, a10_w0.75, a10_w1.5, a10_w2.25, a10_w3, a14_w0.75, a14_w1.5, a14_w2.25, a14_w3, a18_w0.75, a18_w1.5, a18_w2.25, a18_w3], taps_per_condition: 1, target_height_deg: 6.0, response_deadline: 0.5, key_list: [space], seed_mode: same_across_sub, delta: 0.0, plan_seed: 66066, phase_order: [instruction, pointing_target, good_bye]}
+timing: {}
+stimuli:
+  instruction: {type: text, font: Arial, text: "Click alternating targets quickly and accurately. Press SPACE.", color: white, height: 0.72, pos: [0, 0]}
+  target: {type: rect, width: 1.5, height: 6.0, fillColor: "#2ec4b6", lineColor: white, lineWidth: 2, pos: [0, 0]}
+  center_marker: {type: circle, radius: 0.10, fillColor: "#ff6b4a", lineColor: "#ff6b4a", pos: [0, 0]}
+  good_bye: {type: text, font: Arial, text: "Complete: {completed}; mean {mean_mt}; slope {slope}; throughput {throughput}. Press SPACE.", color: white, height: 0.72, pos: [0, 0]}
+triggers:
+  map: {experiment_start: 1, block_start: 10, target_onset: 20, target_hit: 30, movement_complete: 31, movement_timeout: 32, block_end: 90, experiment_end: 99}
+  driver: {type: serial_url, url: "loop://", baudrate: 115200, timeout: 1}
+  policy: {strict: false}
+  timing: {post_delay_s: 0.001}
+qa: {output_dir: outputs/qa, enable_scaling: true, timing_scale: 0.1, min_frames: 1, strict: false, max_wait_s: 25.0, acceptance_criteria: {required_columns: [trial_id, condition, amplitude_deg, target_width_deg, index_of_difficulty, tap_index, active_side, is_homing, completed, movement_time, outcome], triggers_required: true}}
+responder: {type: responders.task_sampler:TaskSamplerResponder, kwargs: {continue_key: space, hit_rate: 0.95, rt_base_s: 0.01, rt_per_bit_s: 0.005}}
+

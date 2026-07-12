@@ -1,0 +1,9 @@
+task_id: T000066
+generated_at: 2026-07-12
+selection_policy: primary protocol plus HCI formulation and ISO standard
+citation_threshold: 100
+papers:
+  - {id: FITTS1954, title: The information capacity of the human motor system in controlling the amplitude of movement, year: 1954, journal: Journal of Experimental Psychology, doi_or_url: "https://doi.org/10.1037/h0055392", citation_count: 20000, open_access: true, is_high_impact: true, used_for: reciprocal tapping protocol}
+  - {id: MB1992, title: Extending Fitts law to two-dimensional tasks, year: 1992, journal: CHI Proceedings, doi_or_url: "https://doi.org/10.1145/142750.142794", citation_count: 3000, open_access: true, is_high_impact: true, used_for: Shannon formulation}
+  - {id: ISO411, title: Evaluation methods for physical input devices, year: 2012, journal: ISO, doi_or_url: "https://www.iso.org/standard/54106.html", citation_count: 100, open_access: true, is_high_impact: true, used_for: input-device evaluation context}
+
