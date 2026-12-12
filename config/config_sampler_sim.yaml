@@ -1,7 +1,7 @@
 subinfo_fields: [{name: subject_id, type: int, constraints: {min: 101, max: 999, digits: 3}}]
 subinfo_mapping: {subject_id: Participant ID, Participant Information: Participant Information, registration_failed: Registration failed, registration_successful: Registration successful, invalid_input: "Invalid {field}"}
 window: {size: [1280, 800], units: deg, screen: 0, bg_color: black, fullscreen: false, monitor_width_cm: 35.5, monitor_distance_cm: 50}
-task: {task_name: Fitts Law Pointing Task, save_path: ./outputs/qa, language: English, voice_enabled: false, total_blocks: 1, total_trials: 32, trial_per_block: 32, conditions: [a6_w0.75, a6_w1.5, a6_w2.25, a6_w3, a10_w0.75, a10_w1.5, a10_w2.25, a10_w3, a14_w0.75, a14_w1.5, a14_w2.25, a14_w3, a18_w0.75, a18_w1.5, a18_w2.25, a18_w3], taps_per_condition: 1, target_height_deg: 6.0, response_deadline: 0.5, key_list: [space], seed_mode: same_across_sub, delta: 0.0, plan_seed: 66066, phase_order: [instruction, pointing_target, good_bye]}
+task: {task_name: Fitts Law Pointing Task, save_path: ./outputs/sim_sampler, language: English, voice_enabled: false, total_blocks: 1, total_trials: 32, trial_per_block: 32, conditions: [a6_w0.75, a6_w1.5, a6_w2.25, a6_w3, a10_w0.75, a10_w1.5, a10_w2.25, a10_w3, a14_w0.75, a14_w1.5, a14_w2.25, a14_w3, a18_w0.75, a18_w1.5, a18_w2.25, a18_w3], taps_per_condition: 1, target_height_deg: 6.0, response_deadline: 0.5, key_list: [space], seed_mode: same_across_sub, delta: 0.0, plan_seed: 66066, phase_order: [instruction, pointing_target, good_bye]}
 timing: {}
 stimuli:
   instruction: {type: text, font: Arial, text: "Click alternating targets quickly and accurately. Press SPACE.", color: white, height: 0.72, pos: [0, 0]}

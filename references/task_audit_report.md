@@ -1,7 +1,7 @@
 # Task Audit Report
 
 ## Findings
-No critical or serious findings remain. QA covers pointer hits and timeouts, all 16 conditions, and deterministic positive MT-ID association.
+The audit corrected repeated same-side targets across set boundaries, cross-platform seed divergence and inclusion of hits after a timeout in movement-time estimates. Diagnostic profiles cover all 16 conditions. Regression tests include missing responses and insufficient variation in difficulty.
 
 ## PsyFlow Ownership
 | Concern | Owner | Assessment |
